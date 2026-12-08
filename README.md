@@ -12,7 +12,7 @@ Analyste statisticien formé à l'ENSAE Dakar, j'ai travaillé sur des données 
 
 ### Prototype d'aide à la lecture critique des essais cliniques randomisés
 
-Projet de groupe (équipe de 4), M1 Santé publique, 2026 (en cours).
+Projet de groupe (équipe de 4), M1 Santé publique, 2026.
 
 Outil qui évalue la méthodologie et la statistique d'un essai randomisé en groupes parallèles à partir de l'article (PDF), selon une grille de 8 critères inspirée de RoB 2, CONSORT 2025 et ICH E9(R1).
 
