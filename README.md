@@ -18,6 +18,7 @@ Outil qui évalue la méthodologie et la statistique d'un essai randomisé en gr
 
 - **Ma contribution** : revue de la littérature pour définir les critères d'évaluation ; architecture, code Python et déploiement de l'interface Streamlit.
 - **Dépôt** : [G1-P2_Prototype-evaluation-essais_cliniques](https://github.com/Enagnon-justin-bognon/G1-P2_Prototype-evaluation-essais_cliniques)
+- **Lien** : [https://g1-p2-prototype-evaluation-essais-cliniques.streamlit.app/]
 
 
 ## Autres projets en statistique et données de santé
